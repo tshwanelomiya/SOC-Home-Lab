@@ -37,8 +37,7 @@ The work documented here was completed in controlled laboratory or simulated env
 - **Cybersecurity Fundamentals Certificate**
 - **Cybersecurity Operations and Defense Specialist Certificate**
 - **Cybersecurity Expert Professional Certificate**
-- **Regenesys Cybersecurity Certificate**
-- **CompTIA Security+ — In Progress**
+- **CompTIA Security+ **
 
 ### Additional Education
 - **Higher Certificate in Business Principles and Practices**
