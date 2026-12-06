@@ -71,7 +71,7 @@ The portfolio demonstrates a structured approach to **authorized** cybersecurity
 
 **Potential engagement areas:** security assessments · vulnerability identification · security monitoring support · phishing/incident analysis · technical security reporting
 
-> **Important:** The projects in this repository are laboratory, training, or simulated engagements. They demonstrate methodology and technical capability and should not be presented as previous commercial client work.
+> **Important:** The projects in this repository are laboratory, training, and simulated engagements. They demonstrate methodology and technical capability.
 
 ## 🧾 Example Deliverables
 
