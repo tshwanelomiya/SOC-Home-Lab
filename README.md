@@ -1,6 +1,6 @@
 # 🛡️ Cybersecurity Operations & Security Analysis Portfolio
 
-Hands-on cybersecurity portfolio demonstrating practical work in **security monitoring, alert triage, network analysis, intrusion detection, vulnerability assessment, web application security, phishing investigation, incident response, and security reporting**. The portfolio is designed for two audiences: **recruiters and hiring managers** evaluating hands-on cybersecurity capability, and **prospective freelance clients** looking for clearly scoped, authorized security assessment and security-analysis work.
+Hands-on cybersecurity portfolio demonstrating practical work in **security monitoring, alert triage, network analysis, intrusion detection, vulnerability assessment, web application security, phishing investigation, incident response, and security reporting**.
 
 The work documented here was completed in controlled laboratory or simulated environments as part of cybersecurity training and independent hands-on practice.
 
@@ -43,35 +43,6 @@ The work documented here was completed in controlled laboratory or simulated env
 - **Higher Certificate in Business Principles and Practices**
 - **Certificate in Accounting Software**
 
-## 👤 Recruiter & Client Overview
-
-### For Recruiters
-This portfolio provides evidence of:
-- Hands-on cybersecurity laboratory experience
-- SOC alert triage and True Positive / False Positive classification
-- Network reconnaissance and traffic analysis
-- IDS configuration and custom detection rules
-- Web application security assessment
-- Phishing, IOC, and incident investigation
-- Security reporting, remediation, and hardening recommendations
-- Practical use of industry-relevant security tools
-
-**Target roles:** SOC Analyst · Cybersecurity Analyst · Junior Security Engineer · Entry-Level Security Operations
-
-### For Freelance Clients
-The portfolio demonstrates a structured approach to **authorized** cybersecurity work, including:
-- Network and service reconnaissance
-- Basic vulnerability and web application assessment
-- Network traffic analysis
-- IDS/detection configuration and validation
-- Phishing and security incident analysis
-- Security findings and remediation documentation
-- Security hardening recommendations
-
-**Potential engagement areas:** security assessments · vulnerability identification · security monitoring support · phishing/incident analysis · technical security reporting
-
-> **Important:** The projects in this repository are laboratory, training, and simulated engagements. They demonstrate methodology and technical capability.
-
 ## 🧾 Example Deliverables
 
 A typical authorized assessment or security-analysis engagement can be documented with:
@@ -83,14 +54,6 @@ A typical authorized assessment or security-analysis engagement can be documente
 6. **Recommendations** — practical remediation and security-hardening actions
 7. **Final report** — concise technical and management-facing summary
 8. **Retesting** — where agreed, validation that identified issues were addressed
-
-## 🔐 Freelance Engagement Principles
-
-For any real-world work, the engagement should begin with **written authorization and clearly defined scope**. Testing should remain within the agreed targets, methods, and time window.
-
-The portfolio is intended to demonstrate a professional workflow rather than imply production experience that has not been obtained.
-
-**Workflow:** Authorization & Scope → Discovery → Assessment → Evidence → Analysis → Reporting → Remediation → Retesting
 
 ## 📂 Featured Work
 
@@ -176,7 +139,7 @@ For authorized security assessments, the portfolio follows a structured workflow
 
 **Authorization & Scope → Discovery → Assessment → Evidence Collection → Analysis → Reporting → Remediation → Retesting**
 
-See **[Security Assessment Methodology](reports/security-assessment-methodology.md)** and **[Freelance Cybersecurity Services](freelance-cybersecurity-services/README.md)**.
+See **[Security Assessment Methodology](reports/security-assessment-methodology.md)**.
 
 ## 📑 Reporting
 
@@ -199,16 +162,6 @@ The repository also contains supporting training material and scenario documenta
 ## ⚠️ Authorization Disclaimer
 
 All security testing documented here was performed against controlled laboratory systems, intentionally vulnerable applications, or simulated scenarios for training and portfolio purposes. No unauthorized systems or networks were tested.
-
-## 🎯 Recruiter Snapshot
-
-**Core strengths:** network analysis, IDS/detection work, vulnerability assessment, phishing investigation, incident documentation, and security reporting.
-
-**Tools:** Splunk, Wazuh, Wireshark, TCPDump, Suricata, Nmap, Burp Suite, Netcat, Kali Linux, Ubuntu, Windows, VMware.
-
-**Development focus:** building deeper end-to-end SIEM/EDR alert-triage investigations and expanding detection engineering depth.
-
-This repository demonstrates hands-on laboratory and simulated-investigation capability. It does not claim production SOC employment or previous commercial consulting engagements.
 
 ---
 
