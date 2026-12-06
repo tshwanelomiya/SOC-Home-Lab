@@ -80,7 +80,7 @@ Used Burp Suite, Wireshark, and Suricata to investigate controlled XSS activity 
 ### 🎣 Simulated Phishing Compromise Investigation
 Investigated a simulated attack chain from phishing email through account compromise, containment, recovery, and endpoint hardening.
 
-**[View investigation](reports/phishing-compromise-investigation.md)** · **[Full report](Investigate%20a%20Simulated%20Compromise%20from%20Phishing%20Email%20to%20Endpoint%20Hardening%20(1).pdf)**
+**[View investigation](reports/phishing-compromise-investigation.md)** · **[Full report](Investigate%20a%20Simulated%20Compromise%20from%20Phishing%20Email%20to%20Endpoint%20Hardening%20%281%29.pdf)**
 
 ### 📡 Netcat HTTP Protocol Analysis
 Manually constructed HTTP requests over TCP to understand application communication at the protocol level.
