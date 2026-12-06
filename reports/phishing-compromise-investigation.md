@@ -27,7 +27,7 @@ A controlled scenario was used to investigate a compromise beginning with a phis
 
 ## Evidence
 
-[Full simulated compromise report](../Investigate%20a%20Simulated%20Compromise%20from%20Phishing%20Email%20to%20Endpoint%20Hardening%20(1).pdf)
+[Full simulated compromise report](../Investigate%20a%20Simulated%20Compromise%20from%20Phishing%20Email%20to%20Endpoint%20Hardening%20%281%29.pdf)
 
 The same case-study folder also contains supporting **Network Reconnaissance**, **Netcat HTTP**, and **OWASP Incident Report** evidence.
 
