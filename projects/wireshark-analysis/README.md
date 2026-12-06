@@ -19,6 +19,6 @@ Wireshark | TCPDump | Packet Analysis | HTTP Analysis | Network Investigation
 
 ## Evidence
 
-[View the Wireshark packet-capture report](../../Wireshark%20packet%20capture.pdf)
+[View the Wireshark network traffic analysis report](../../Wireshark-network-traffic-analysis.pdf)
 
 > All traffic was generated in an authorized laboratory environment.
