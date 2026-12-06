@@ -28,6 +28,6 @@ Suricata | IDS | Detection Engineering | Network Security | Alert Analysis | Rul
 
 ## Evidence
 
-[View the Suricata report](../../Suricata.pdf)
+[View the Suricata IDS and detection engineering report](../../Suricata-ids-detection-engineering.pdf)
 
 > All testing was conducted against controlled lab systems.
