@@ -12,6 +12,7 @@ The work documented here was completed in controlled laboratory or simulated env
 - IDS configuration and detection-rule development
 - Web application security testing
 - Phishing and IOC investigation
+- Honeypot deployment and attack observation
 - Incident investigation and reporting
 - Security hardening recommendations
 
@@ -29,7 +30,6 @@ The work documented here was completed in controlled laboratory or simulated env
 | Platforms | Kali Linux, Ubuntu, Windows, VMware |
 | Security Operations | Alert Triage, Investigation, Escalation |
 | Reporting | Incident & Vulnerability Reports |
-
 
 ## 🎓 Certifications & Training
 
@@ -57,32 +57,44 @@ A typical authorized assessment or security-analysis engagement can be documente
 
 ## 📂 Featured Work
 
+### 🎣 T-Pot Honeypot — Cloud-Based Threat Observation
+
+Deployed a T-Pot honeypot in an Ubuntu AWS EC2 environment and used its dashboards and collected telemetry to observe and investigate unsolicited activity reaching exposed services. The project journal and screenshots document the deployment work and investigation evidence.
+
+**[View T-Pot Honeypot project, journal & screenshots](T-Pot-Honeypot/README.md)**
+
 ### 🚨 Suricata IDS & Detection Engineering
+
 Configured Suricata, developed custom detection rules for controlled Nmap and XSS-related activity, investigated signature errors, and validated alerts.
 
 **[View project](projects/suricata-ids/README.md)** · **[View report](Suricata-ids-detection-engineering.pdf)**
 
 ### 🕵️ Wireshark Network Traffic Analysis
+
 Captured and analyzed TCP/HTTP traffic generated during controlled web security testing and correlated network observations with IDS activity.
 
 **[View project](projects/wireshark-analysis/README.md)** · **[View report](Wireshark-network-traffic-analysis.pdf)**
 
 ### 🔎 Network Reconnaissance
+
 Performed authorized host discovery, port scanning, service enumeration, and attack-surface analysis using Nmap.
 
 **[View project](projects/nmap-reconnaissance/README.md)** · **[View report](Investigate%20a%20Simulated%20Compromise%20from%20Phishing%20Email%20to%20Endpoint%20Hardening/Network%20Reconnaissance.pdf)**
 
 ### 🌐 OWASP Juice Shop Security Assessment
+
 Used Burp Suite, Wireshark, and Suricata to investigate controlled XSS activity against the intentionally vulnerable OWASP Juice Shop application.
 
 **[View project](projects/web-application-security/README.md)** · **[XSS report](owasp-juice-shop-xss-assessment.pdf)** · **[Incident report](Investigate%20a%20Simulated%20Compromise%20from%20Phishing%20Email%20to%20Endpoint%20Hardening/OWASP%20Incident%20Report.pdf)**
 
 ### 🎣 Simulated Phishing Compromise Investigation
+
 Investigated a simulated attack chain from phishing email through account compromise, containment, recovery, and endpoint hardening.
 
-**[View investigation](reports/phishing-compromise-investigation.md)** · **[Full report](Investigate%20a%20Simulated%20Compromise%20from%20Phishing%20Email%20to%20Endpoint%20Hardening%20%281%29.pdf)**
+**[View investigation](reports/phishing-compromise-investigation.md)**
 
 ### 📡 Netcat HTTP Protocol Analysis
+
 Manually constructed HTTP requests over TCP to understand application communication at the protocol level.
 
 **[View project](projects/netcat-http-analysis/README.md)** · **[View report](Investigate%20a%20Simulated%20Compromise%20from%20Phishing%20Email%20to%20Endpoint%20Hardening/Netcat%20GET%20request.pdf)**
@@ -131,6 +143,18 @@ Typical lab architecture:
                     │ Windows Host    │
                     │ OWASP Juice Shop│
                     └─────────────────┘
+
+       Separate cloud honeypot environment:
+              Kali Linux / Windows Host
+                       │
+                    Internet
+                       │
+                Ubuntu AWS EC2
+                  T-Pot Honeypot
+                       │
+                Attack telemetry
+                       │
+                 T-Pot dashboards
 ```
 
 ## 💼 Authorized Security Assessment Workflow
@@ -154,10 +178,6 @@ Security reports in this repository are designed to document:
 - Detection methodology
 - Remediation recommendations
 - Security hardening
-
-## 📁 Supporting Case-Study Material
-
-The repository also contains supporting training material and scenario documentation, including the **SafariPay scenario** and the **Simulated Phishing Compromise** case study. These are kept separate from the main project summaries so the portfolio remains easy to navigate.
 
 ## ⚠️ Authorization Disclaimer
 
